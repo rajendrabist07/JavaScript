@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Complete Guide • 31 Topics</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Floating Background Elements -->
+    <div class="gradient-bg"></div>
+    <div class="floating-shapes">
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Glass Header -->
+      <header class="glass-header">
+        <div class="header-top">
+          <div class="logo-area">
+            <div class="logo-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="logo-text">
+              <h1>JavaScript<span>Complete Guide</span></h1>
+              <p>31 Topics • Production Ready • Glassmorphism UI</p>
+            </div>
+          </div>
+
+          <div class="header-stats">
+            <div class="stat-item">
+              <span class="stat-label">Topics</span>
+              <span class="stat-value" id="totalTopics">31</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Completed</span>
+              <span class="stat-value" id="completedCount">0</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Progress</span>
+              <span class="stat-value" id="progressPercent">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div
+              class="progress-fill"
+              id="progressFill"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+
+        <!-- Search & Filter -->
+        <div class="search-filter">
+          <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search topics, methods, examples..."
+            />
+          </div>
+
+          <div class="category-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="core">Core</button>
+            <button class="filter-btn" data-filter="control">Control</button>
+            <button class="filter-btn" data-filter="functions">
+              Functions
+            </button>
+            <button class="filter-btn" data-filter="data">Data</button>
+            <button class="filter-btn" data-filter="advanced">Advanced</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Topics Grid -->
+      <div class="topics-grid" id="topicsGrid"></div>
+
+      <!-- Topic Modal -->
+      <div class="modal" id="topicModal">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 id="modalTitle"></h2>
+            <button class="close-btn" onclick="closeModal()">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          <div class="modal-body" id="modalBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
